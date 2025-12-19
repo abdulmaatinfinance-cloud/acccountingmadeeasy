@@ -1,0 +1,5 @@
+{
+  "name": "Accounting Made Easy",
+  "description": "Enterprise-grade bank statement analyzer that makes accounting transparent. Process hundreds of pages, verify AI categorization, and export for manual auditing.",
+  "requestFramePermissions": []
+}
